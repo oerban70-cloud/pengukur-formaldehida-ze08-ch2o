@@ -8,7 +8,7 @@ menampilkannya sebagai angka di OLED, plus buzzer begitu angka melewati
 ambang WHO, supaya kamu tahu kapan membuka jendela dan kapan kamar sudah
 aman ditiduri.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/WhIy2z5FamE
 
 ## Angka yang dipakai alat ini
 
